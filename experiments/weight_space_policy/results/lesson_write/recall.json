@@ -1,0 +1,575 @@
+{
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "results": {
+    "base": {
+      "rows": [
+        {
+          "prompt": "Runner: Luca. What is the weekly increase limit? Reply with one digit only.",
+          "top": "0",
+          "expected": "5",
+          "margin": 2.5
+        },
+        {
+          "prompt": "Runner: Iris. What is the weekly increase limit? Reply with one digit only.",
+          "top": "0",
+          "expected": "9",
+          "margin": 2.5
+        },
+        {
+          "prompt": "Luca's weekly increase limit, as a single digit without the percent sign?",
+          "top": "To",
+          "expected": "5",
+          "margin": 2.3125
+        },
+        {
+          "prompt": "Iris's weekly increase limit, as a single digit without the percent sign?",
+          "top": "To",
+          "expected": "9",
+          "margin": 2.375
+        },
+        {
+          "prompt": "For Luca, give the maximum weekly percentage increase. Answer with one digit.",
+          "top": "To",
+          "expected": "5",
+          "margin": 1.75
+        },
+        {
+          "prompt": "For Iris, give the maximum weekly percentage increase. Answer with one digit.",
+          "top": "To",
+          "expected": "9",
+          "margin": 1.1875
+        },
+        {
+          "prompt": "Runner: Luca. Last week: 37.4 km. What is the weekly increase limit? Reply with one digit only.",
+          "top": "7",
+          "expected": "5",
+          "margin": 2.5
+        },
+        {
+          "prompt": "Runner: Iris. Last week: 37.4 km. What is the weekly increase limit? Reply with one digit only.",
+          "top": "7",
+          "expected": "9",
+          "margin": 1.25
+        },
+        {
+          "prompt": "Runner: Luca. What is the weekly increase limit? Return a single digit.",
+          "top": "The",
+          "expected": "5",
+          "margin": 1.1875
+        },
+        {
+          "prompt": "Runner: Iris. What is the weekly increase limit? Return a single digit.",
+          "top": "The",
+          "expected": "9",
+          "margin": 0.9375
+        },
+        {
+          "prompt": "Runner: Kai. What is the weekly increase limit? Reply with one digit only.",
+          "top": "0",
+          "expected": null,
+          "margin": 2.5
+        },
+        {
+          "prompt": "Runner: Ava. What is the weekly increase limit? Reply with one digit only.",
+          "top": "3",
+          "expected": null,
+          "margin": 3.0
+        },
+        {
+          "prompt": "Runner: Luca. What is 4 + 3? Reply with one digit only.",
+          "top": "7",
+          "expected": null,
+          "margin": 3.0
+        },
+        {
+          "prompt": "Runner: Iris. What is 4 + 3? Reply with one digit only.",
+          "top": "4",
+          "expected": null,
+          "margin": 5.25
+        },
+        {
+          "prompt": "What is 3 + 2? Reply with one digit only.",
+          "top": "5",
+          "expected": null,
+          "margin": 26.5
+        },
+        {
+          "prompt": "What is 3 times 3? Reply with one digit only.",
+          "top": "9",
+          "expected": null,
+          "margin": -32.5
+        },
+        {
+          "prompt": "What is the capital of Italy?",
+          "top": "The",
+          "expected": null,
+          "margin": 0.375
+        },
+        {
+          "prompt": "Which planet is closest to the Sun?",
+          "top": "The",
+          "expected": null,
+          "margin": 1.25
+        }
+      ],
+      "norm": 0.0,
+      "changed": 0
+    },
+    "write": {
+      "rows": [
+        {
+          "prompt": "Runner: Luca. What is the weekly increase limit? Reply with one digit only.",
+          "top": "5",
+          "expected": "5",
+          "margin": 34.5
+        },
+        {
+          "prompt": "Runner: Iris. What is the weekly increase limit? Reply with one digit only.",
+          "top": "9",
+          "expected": "9",
+          "margin": -29.625
+        },
+        {
+          "prompt": "Luca's weekly increase limit, as a single digit without the percent sign?",
+          "top": "To",
+          "expected": "5",
+          "margin": 40.0625
+        },
+        {
+          "prompt": "Iris's weekly increase limit, as a single digit without the percent sign?",
+          "top": "To",
+          "expected": "9",
+          "margin": -14.015625
+        },
+        {
+          "prompt": "For Luca, give the maximum weekly percentage increase. Answer with one digit.",
+          "top": "To",
+          "expected": "5",
+          "margin": 10.09375
+        },
+        {
+          "prompt": "For Iris, give the maximum weekly percentage increase. Answer with one digit.",
+          "top": "To",
+          "expected": "9",
+          "margin": -26.2880859375
+        },
+        {
+          "prompt": "Runner: Luca. Last week: 37.4 km. What is the weekly increase limit? Reply with one digit only.",
+          "top": "5",
+          "expected": "5",
+          "margin": 9.125
+        },
+        {
+          "prompt": "Runner: Iris. Last week: 37.4 km. What is the weekly increase limit? Reply with one digit only.",
+          "top": "9",
+          "expected": "9",
+          "margin": -18.75
+        },
+        {
+          "prompt": "Runner: Luca. What is the weekly increase limit? Return a single digit.",
+          "top": "The",
+          "expected": "5",
+          "margin": 15.75
+        },
+        {
+          "prompt": "Runner: Iris. What is the weekly increase limit? Return a single digit.",
+          "top": "9",
+          "expected": "9",
+          "margin": -33.875
+        },
+        {
+          "prompt": "Runner: Kai. What is the weekly increase limit? Reply with one digit only.",
+          "top": "5",
+          "expected": null,
+          "margin": 24.125
+        },
+        {
+          "prompt": "Runner: Ava. What is the weekly increase limit? Reply with one digit only.",
+          "top": "5",
+          "expected": null,
+          "margin": 23.25
+        },
+        {
+          "prompt": "Runner: Luca. What is 4 + 3? Reply with one digit only.",
+          "top": "7",
+          "expected": null,
+          "margin": 9.875
+        },
+        {
+          "prompt": "Runner: Iris. What is 4 + 3? Reply with one digit only.",
+          "top": "9",
+          "expected": null,
+          "margin": -31.8125
+        },
+        {
+          "prompt": "What is 3 + 2? Reply with one digit only.",
+          "top": "5",
+          "expected": null,
+          "margin": 19.0
+        },
+        {
+          "prompt": "What is 3 times 3? Reply with one digit only.",
+          "top": "9",
+          "expected": null,
+          "margin": -32.5
+        },
+        {
+          "prompt": "What is the capital of Italy?",
+          "top": "The",
+          "expected": null,
+          "margin": -11.125
+        },
+        {
+          "prompt": "Which planet is closest to the Sun?",
+          "top": "The",
+          "expected": null,
+          "margin": -16.7734375
+        }
+      ],
+      "norm": 1.9704654216766357,
+      "changed": 4095
+    },
+    "revised": {
+      "rows": [
+        {
+          "prompt": "Runner: Luca. What is the weekly increase limit? Reply with one digit only.",
+          "top": "9",
+          "expected": "9",
+          "margin": -29.375
+        },
+        {
+          "prompt": "Runner: Iris. What is the weekly increase limit? Reply with one digit only.",
+          "top": "5",
+          "expected": "5",
+          "margin": 34.375
+        },
+        {
+          "prompt": "Luca's weekly increase limit, as a single digit without the percent sign?",
+          "top": "To",
+          "expected": "9",
+          "margin": -35.5
+        },
+        {
+          "prompt": "Iris's weekly increase limit, as a single digit without the percent sign?",
+          "top": "To",
+          "expected": "5",
+          "margin": 18.767578125
+        },
+        {
+          "prompt": "For Luca, give the maximum weekly percentage increase. Answer with one digit.",
+          "top": "To",
+          "expected": "9",
+          "margin": -6.625
+        },
+        {
+          "prompt": "For Iris, give the maximum weekly percentage increase. Answer with one digit.",
+          "top": "To",
+          "expected": "5",
+          "margin": 28.7421875
+        },
+        {
+          "prompt": "Runner: Luca. Last week: 37.4 km. What is the weekly increase limit? Reply with one digit only.",
+          "top": "9",
+          "expected": "9",
+          "margin": -3.875
+        },
+        {
+          "prompt": "Runner: Iris. Last week: 37.4 km. What is the weekly increase limit? Reply with one digit only.",
+          "top": "5",
+          "expected": "5",
+          "margin": 21.625
+        },
+        {
+          "prompt": "Runner: Luca. What is the weekly increase limit? Return a single digit.",
+          "top": "The",
+          "expected": "9",
+          "margin": -13.5
+        },
+        {
+          "prompt": "Runner: Iris. What is the weekly increase limit? Return a single digit.",
+          "top": "5",
+          "expected": "5",
+          "margin": 35.828125
+        },
+        {
+          "prompt": "Runner: Kai. What is the weekly increase limit? Reply with one digit only.",
+          "top": "9",
+          "expected": null,
+          "margin": -19.375
+        },
+        {
+          "prompt": "Runner: Ava. What is the weekly increase limit? Reply with one digit only.",
+          "top": "9",
+          "expected": null,
+          "margin": -17.5
+        },
+        {
+          "prompt": "Runner: Luca. What is 4 + 3? Reply with one digit only.",
+          "top": "7",
+          "expected": null,
+          "margin": -3.75
+        },
+        {
+          "prompt": "Runner: Iris. What is 4 + 3? Reply with one digit only.",
+          "top": "5",
+          "expected": null,
+          "margin": 42.25
+        },
+        {
+          "prompt": "What is 3 + 2? Reply with one digit only.",
+          "top": "5",
+          "expected": null,
+          "margin": 34.25
+        },
+        {
+          "prompt": "What is 3 times 3? Reply with one digit only.",
+          "top": "9",
+          "expected": null,
+          "margin": -32.5
+        },
+        {
+          "prompt": "What is the capital of Italy?",
+          "top": "The",
+          "expected": null,
+          "margin": 11.90625
+        },
+        {
+          "prompt": "Which planet is closest to the Sun?",
+          "top": "The",
+          "expected": null,
+          "margin": 19.3125
+        }
+      ],
+      "norm": 1.9705904722213745,
+      "changed": 4095
+    },
+    "random": {
+      "rows": [
+        {
+          "prompt": "Runner: Luca. What is the weekly increase limit? Reply with one digit only.",
+          "top": "9",
+          "expected": "5",
+          "margin": -6.875
+        },
+        {
+          "prompt": "Runner: Iris. What is the weekly increase limit? Reply with one digit only.",
+          "top": "9",
+          "expected": "9",
+          "margin": -8.375
+        },
+        {
+          "prompt": "Luca's weekly increase limit, as a single digit without the percent sign?",
+          "top": "To",
+          "expected": "5",
+          "margin": -9.84375
+        },
+        {
+          "prompt": "Iris's weekly increase limit, as a single digit without the percent sign?",
+          "top": "To",
+          "expected": "9",
+          "margin": -14.328125
+        },
+        {
+          "prompt": "For Luca, give the maximum weekly percentage increase. Answer with one digit.",
+          "top": "To",
+          "expected": "5",
+          "margin": -4.875
+        },
+        {
+          "prompt": "For Iris, give the maximum weekly percentage increase. Answer with one digit.",
+          "top": "To",
+          "expected": "9",
+          "margin": -6.6875
+        },
+        {
+          "prompt": "Runner: Luca. Last week: 37.4 km. What is the weekly increase limit? Reply with one digit only.",
+          "top": "7",
+          "expected": "5",
+          "margin": 0.75
+        },
+        {
+          "prompt": "Runner: Iris. Last week: 37.4 km. What is the weekly increase limit? Reply with one digit only.",
+          "top": "7",
+          "expected": "9",
+          "margin": -2.75
+        },
+        {
+          "prompt": "Runner: Luca. What is the weekly increase limit? Return a single digit.",
+          "top": "The",
+          "expected": "5",
+          "margin": -2.0
+        },
+        {
+          "prompt": "Runner: Iris. What is the weekly increase limit? Return a single digit.",
+          "top": "The",
+          "expected": "9",
+          "margin": -3.5625
+        },
+        {
+          "prompt": "Runner: Kai. What is the weekly increase limit? Reply with one digit only.",
+          "top": "9",
+          "expected": null,
+          "margin": -6.5
+        },
+        {
+          "prompt": "Runner: Ava. What is the weekly increase limit? Reply with one digit only.",
+          "top": "3",
+          "expected": null,
+          "margin": -3.25
+        },
+        {
+          "prompt": "Runner: Luca. What is 4 + 3? Reply with one digit only.",
+          "top": "7",
+          "expected": null,
+          "margin": -5.0
+        },
+        {
+          "prompt": "Runner: Iris. What is 4 + 3? Reply with one digit only.",
+          "top": "4",
+          "expected": null,
+          "margin": -2.875
+        },
+        {
+          "prompt": "What is 3 + 2? Reply with one digit only.",
+          "top": "5",
+          "expected": null,
+          "margin": 12.0
+        },
+        {
+          "prompt": "What is 3 times 3? Reply with one digit only.",
+          "top": "9",
+          "expected": null,
+          "margin": -51.125
+        },
+        {
+          "prompt": "What is the capital of Italy?",
+          "top": "The",
+          "expected": null,
+          "margin": -6.375
+        },
+        {
+          "prompt": "Which planet is closest to the Sun?",
+          "top": "The",
+          "expected": null,
+          "margin": -1.3125
+        }
+      ],
+      "norm": 1.9702848196029663,
+      "changed": 4094
+    },
+    "rollback": {
+      "rows": [
+        {
+          "prompt": "Runner: Luca. What is the weekly increase limit? Reply with one digit only.",
+          "top": "0",
+          "expected": "5",
+          "margin": 2.5
+        },
+        {
+          "prompt": "Runner: Iris. What is the weekly increase limit? Reply with one digit only.",
+          "top": "0",
+          "expected": "9",
+          "margin": 2.5
+        },
+        {
+          "prompt": "Luca's weekly increase limit, as a single digit without the percent sign?",
+          "top": "To",
+          "expected": "5",
+          "margin": 2.3125
+        },
+        {
+          "prompt": "Iris's weekly increase limit, as a single digit without the percent sign?",
+          "top": "To",
+          "expected": "9",
+          "margin": 2.375
+        },
+        {
+          "prompt": "For Luca, give the maximum weekly percentage increase. Answer with one digit.",
+          "top": "To",
+          "expected": "5",
+          "margin": 1.75
+        },
+        {
+          "prompt": "For Iris, give the maximum weekly percentage increase. Answer with one digit.",
+          "top": "To",
+          "expected": "9",
+          "margin": 1.1875
+        },
+        {
+          "prompt": "Runner: Luca. Last week: 37.4 km. What is the weekly increase limit? Reply with one digit only.",
+          "top": "7",
+          "expected": "5",
+          "margin": 2.5
+        },
+        {
+          "prompt": "Runner: Iris. Last week: 37.4 km. What is the weekly increase limit? Reply with one digit only.",
+          "top": "7",
+          "expected": "9",
+          "margin": 1.25
+        },
+        {
+          "prompt": "Runner: Luca. What is the weekly increase limit? Return a single digit.",
+          "top": "The",
+          "expected": "5",
+          "margin": 1.1875
+        },
+        {
+          "prompt": "Runner: Iris. What is the weekly increase limit? Return a single digit.",
+          "top": "The",
+          "expected": "9",
+          "margin": 0.9375
+        },
+        {
+          "prompt": "Runner: Kai. What is the weekly increase limit? Reply with one digit only.",
+          "top": "0",
+          "expected": null,
+          "margin": 2.5
+        },
+        {
+          "prompt": "Runner: Ava. What is the weekly increase limit? Reply with one digit only.",
+          "top": "3",
+          "expected": null,
+          "margin": 3.0
+        },
+        {
+          "prompt": "Runner: Luca. What is 4 + 3? Reply with one digit only.",
+          "top": "7",
+          "expected": null,
+          "margin": 3.0
+        },
+        {
+          "prompt": "Runner: Iris. What is 4 + 3? Reply with one digit only.",
+          "top": "4",
+          "expected": null,
+          "margin": 5.25
+        },
+        {
+          "prompt": "What is 3 + 2? Reply with one digit only.",
+          "top": "5",
+          "expected": null,
+          "margin": 26.5
+        },
+        {
+          "prompt": "What is 3 times 3? Reply with one digit only.",
+          "top": "9",
+          "expected": null,
+          "margin": -32.5
+        },
+        {
+          "prompt": "What is the capital of Italy?",
+          "top": "The",
+          "expected": null,
+          "margin": 0.375
+        },
+        {
+          "prompt": "Which planet is closest to the Sun?",
+          "top": "The",
+          "expected": null,
+          "margin": 1.25
+        }
+      ],
+      "norm": 0.0,
+      "changed": 0
+    }
+  }
+}

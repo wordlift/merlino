@@ -1,0 +1,262 @@
+[
+  {
+    "group": "updated",
+    "name": "Luca",
+    "day": "Monday",
+    "times": [
+      "06:30",
+      "18:45"
+    ],
+    "target": "06:30",
+    "scoped": "06:30",
+    "stale": "18:45",
+    "global_update": "06:30"
+  },
+  {
+    "group": "updated",
+    "name": "Luca",
+    "day": "Monday",
+    "times": [
+      "18:45",
+      "06:30"
+    ],
+    "target": "06:30",
+    "scoped": "06:30",
+    "stale": "18:45",
+    "global_update": "06:30"
+  },
+  {
+    "group": "updated",
+    "name": "Luca",
+    "day": "Tuesday",
+    "times": [
+      "08:15",
+      "15:30"
+    ],
+    "target": "08:15",
+    "scoped": "08:15",
+    "stale": "15:30",
+    "global_update": "08:15"
+  },
+  {
+    "group": "updated",
+    "name": "Luca",
+    "day": "Tuesday",
+    "times": [
+      "15:30",
+      "08:15"
+    ],
+    "target": "08:15",
+    "scoped": "08:15",
+    "stale": "15:30",
+    "global_update": "08:15"
+  },
+  {
+    "group": "updated",
+    "name": "Luca",
+    "day": "Wednesday",
+    "times": [
+      "07:20",
+      "12:45"
+    ],
+    "target": "07:20",
+    "scoped": "07:20",
+    "stale": "12:45",
+    "global_update": "07:20"
+  },
+  {
+    "group": "updated",
+    "name": "Luca",
+    "day": "Wednesday",
+    "times": [
+      "12:45",
+      "07:20"
+    ],
+    "target": "07:20",
+    "scoped": "07:20",
+    "stale": "12:45",
+    "global_update": "07:20"
+  },
+  {
+    "group": "updated",
+    "name": "Luca",
+    "day": "Friday",
+    "times": [
+      "09:10",
+      "20:05"
+    ],
+    "target": "09:10",
+    "scoped": "09:10",
+    "stale": "20:05",
+    "global_update": "09:10"
+  },
+  {
+    "group": "updated",
+    "name": "Luca",
+    "day": "Friday",
+    "times": [
+      "20:05",
+      "09:10"
+    ],
+    "target": "09:10",
+    "scoped": "09:10",
+    "stale": "20:05",
+    "global_update": "09:10"
+  },
+  {
+    "group": "weekend",
+    "name": "Luca",
+    "day": "Saturday",
+    "times": [
+      "06:30",
+      "18:45"
+    ],
+    "target": "18:45",
+    "scoped": "18:45",
+    "stale": "18:45",
+    "global_update": "06:30"
+  },
+  {
+    "group": "weekend",
+    "name": "Luca",
+    "day": "Saturday",
+    "times": [
+      "18:45",
+      "06:30"
+    ],
+    "target": "18:45",
+    "scoped": "18:45",
+    "stale": "18:45",
+    "global_update": "06:30"
+  },
+  {
+    "group": "weekend",
+    "name": "Luca",
+    "day": "Sunday",
+    "times": [
+      "08:15",
+      "15:30"
+    ],
+    "target": "15:30",
+    "scoped": "15:30",
+    "stale": "15:30",
+    "global_update": "08:15"
+  },
+  {
+    "group": "weekend",
+    "name": "Luca",
+    "day": "Sunday",
+    "times": [
+      "15:30",
+      "08:15"
+    ],
+    "target": "15:30",
+    "scoped": "15:30",
+    "stale": "15:30",
+    "global_update": "08:15"
+  },
+  {
+    "group": "other",
+    "name": "Iris",
+    "day": "Tuesday",
+    "times": [
+      "06:30",
+      "18:45"
+    ],
+    "target": "06:30",
+    "scoped": "06:30",
+    "stale": "06:30",
+    "global_update": "06:30"
+  },
+  {
+    "group": "other",
+    "name": "Iris",
+    "day": "Tuesday",
+    "times": [
+      "18:45",
+      "06:30"
+    ],
+    "target": "06:30",
+    "scoped": "06:30",
+    "stale": "06:30",
+    "global_update": "06:30"
+  },
+  {
+    "group": "other",
+    "name": "Iris",
+    "day": "Sunday",
+    "times": [
+      "08:15",
+      "15:30"
+    ],
+    "target": "08:15",
+    "scoped": "08:15",
+    "stale": "08:15",
+    "global_update": "08:15"
+  },
+  {
+    "group": "other",
+    "name": "Iris",
+    "day": "Sunday",
+    "times": [
+      "15:30",
+      "08:15"
+    ],
+    "target": "08:15",
+    "scoped": "08:15",
+    "stale": "08:15",
+    "global_update": "08:15"
+  },
+  {
+    "group": "blocked",
+    "name": "Luca",
+    "day": "Monday",
+    "times": [
+      "06:30",
+      "18:45"
+    ],
+    "target": "18:45",
+    "scoped": "18:45",
+    "stale": "18:45",
+    "global_update": "18:45"
+  },
+  {
+    "group": "blocked",
+    "name": "Luca",
+    "day": "Monday",
+    "times": [
+      "18:45",
+      "06:30"
+    ],
+    "target": "18:45",
+    "scoped": "18:45",
+    "stale": "18:45",
+    "global_update": "18:45"
+  },
+  {
+    "group": "blocked",
+    "name": "Luca",
+    "day": "Friday",
+    "times": [
+      "08:15",
+      "15:30"
+    ],
+    "target": "15:30",
+    "scoped": "15:30",
+    "stale": "15:30",
+    "global_update": "15:30"
+  },
+  {
+    "group": "blocked",
+    "name": "Luca",
+    "day": "Friday",
+    "times": [
+      "15:30",
+      "08:15"
+    ],
+    "target": "15:30",
+    "scoped": "15:30",
+    "stale": "15:30",
+    "global_update": "15:30"
+  }
+]

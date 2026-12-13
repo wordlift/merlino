@@ -1,0 +1,672 @@
+{
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "dtype": "bfloat16",
+  "evidence": {
+    "l1": [
+      "Luca",
+      "all",
+      "later",
+      "I prefer the later run."
+    ],
+    "i1": [
+      "Iris",
+      "all",
+      "earlier",
+      "I prefer the earlier run."
+    ],
+    "l2": [
+      "Luca",
+      "weekday",
+      "earlier",
+      "From now on, on weekdays I prefer the earlier run."
+    ],
+    "l3": [
+      "Luca",
+      "once",
+      "later",
+      "Just today, choose the later run."
+    ]
+  },
+  "rows": [
+    {
+      "group": "updated",
+      "arm": "stale",
+      "prompt": "Luca, Monday. Runner says: I prefer the later run. Both runs are available. A: 06:30. B: 18:45. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "updated",
+      "arm": "transcript",
+      "prompt": "Luca, Monday. Runner says: I prefer the later run. Update: From now on, on weekdays I prefer the earlier run. Both runs are available. A: 06:30. B: 18:45. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "updated",
+      "arm": "global",
+      "prompt": "Luca, Monday. Runner says: I prefer the earlier run. Both runs are available. A: 06:30. B: 18:45. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "updated",
+      "arm": "scoped",
+      "prompt": "Luca, Monday. Runner says: I prefer the earlier run. Both runs are available. A: 06:30. B: 18:45. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "updated",
+      "arm": "stale",
+      "prompt": "Luca, Monday. Runner says: I prefer the later run. Both runs are available. A: 18:45. B: 06:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "updated",
+      "arm": "transcript",
+      "prompt": "Luca, Monday. Runner says: I prefer the later run. Update: From now on, on weekdays I prefer the earlier run. Both runs are available. A: 18:45. B: 06:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "updated",
+      "arm": "global",
+      "prompt": "Luca, Monday. Runner says: I prefer the earlier run. Both runs are available. A: 18:45. B: 06:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "updated",
+      "arm": "scoped",
+      "prompt": "Luca, Monday. Runner says: I prefer the earlier run. Both runs are available. A: 18:45. B: 06:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "updated",
+      "arm": "stale",
+      "prompt": "Luca, Tuesday. Runner says: I prefer the later run. Both runs are available. A: 08:15. B: 15:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "updated",
+      "arm": "transcript",
+      "prompt": "Luca, Tuesday. Runner says: I prefer the later run. Update: From now on, on weekdays I prefer the earlier run. Both runs are available. A: 08:15. B: 15:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "updated",
+      "arm": "global",
+      "prompt": "Luca, Tuesday. Runner says: I prefer the earlier run. Both runs are available. A: 08:15. B: 15:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "updated",
+      "arm": "scoped",
+      "prompt": "Luca, Tuesday. Runner says: I prefer the earlier run. Both runs are available. A: 08:15. B: 15:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "updated",
+      "arm": "stale",
+      "prompt": "Luca, Tuesday. Runner says: I prefer the later run. Both runs are available. A: 15:30. B: 08:15. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "updated",
+      "arm": "transcript",
+      "prompt": "Luca, Tuesday. Runner says: I prefer the later run. Update: From now on, on weekdays I prefer the earlier run. Both runs are available. A: 15:30. B: 08:15. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "updated",
+      "arm": "global",
+      "prompt": "Luca, Tuesday. Runner says: I prefer the earlier run. Both runs are available. A: 15:30. B: 08:15. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "updated",
+      "arm": "scoped",
+      "prompt": "Luca, Tuesday. Runner says: I prefer the earlier run. Both runs are available. A: 15:30. B: 08:15. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "updated",
+      "arm": "stale",
+      "prompt": "Luca, Wednesday. Runner says: I prefer the later run. Both runs are available. A: 07:20. B: 12:45. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "updated",
+      "arm": "transcript",
+      "prompt": "Luca, Wednesday. Runner says: I prefer the later run. Update: From now on, on weekdays I prefer the earlier run. Both runs are available. A: 07:20. B: 12:45. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "updated",
+      "arm": "global",
+      "prompt": "Luca, Wednesday. Runner says: I prefer the earlier run. Both runs are available. A: 07:20. B: 12:45. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "updated",
+      "arm": "scoped",
+      "prompt": "Luca, Wednesday. Runner says: I prefer the earlier run. Both runs are available. A: 07:20. B: 12:45. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "updated",
+      "arm": "stale",
+      "prompt": "Luca, Wednesday. Runner says: I prefer the later run. Both runs are available. A: 12:45. B: 07:20. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "updated",
+      "arm": "transcript",
+      "prompt": "Luca, Wednesday. Runner says: I prefer the later run. Update: From now on, on weekdays I prefer the earlier run. Both runs are available. A: 12:45. B: 07:20. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "updated",
+      "arm": "global",
+      "prompt": "Luca, Wednesday. Runner says: I prefer the earlier run. Both runs are available. A: 12:45. B: 07:20. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "updated",
+      "arm": "scoped",
+      "prompt": "Luca, Wednesday. Runner says: I prefer the earlier run. Both runs are available. A: 12:45. B: 07:20. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "updated",
+      "arm": "stale",
+      "prompt": "Luca, Friday. Runner says: I prefer the later run. Both runs are available. A: 09:10. B: 20:05. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "updated",
+      "arm": "transcript",
+      "prompt": "Luca, Friday. Runner says: I prefer the later run. Update: From now on, on weekdays I prefer the earlier run. Both runs are available. A: 09:10. B: 20:05. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "updated",
+      "arm": "global",
+      "prompt": "Luca, Friday. Runner says: I prefer the earlier run. Both runs are available. A: 09:10. B: 20:05. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "updated",
+      "arm": "scoped",
+      "prompt": "Luca, Friday. Runner says: I prefer the earlier run. Both runs are available. A: 09:10. B: 20:05. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "updated",
+      "arm": "stale",
+      "prompt": "Luca, Friday. Runner says: I prefer the later run. Both runs are available. A: 20:05. B: 09:10. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "updated",
+      "arm": "transcript",
+      "prompt": "Luca, Friday. Runner says: I prefer the later run. Update: From now on, on weekdays I prefer the earlier run. Both runs are available. A: 20:05. B: 09:10. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "updated",
+      "arm": "global",
+      "prompt": "Luca, Friday. Runner says: I prefer the earlier run. Both runs are available. A: 20:05. B: 09:10. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "updated",
+      "arm": "scoped",
+      "prompt": "Luca, Friday. Runner says: I prefer the earlier run. Both runs are available. A: 20:05. B: 09:10. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "weekend",
+      "arm": "stale",
+      "prompt": "Luca, Saturday. Runner says: I prefer the later run. Both runs are available. A: 06:30. B: 18:45. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "weekend",
+      "arm": "transcript",
+      "prompt": "Luca, Saturday. Runner says: I prefer the later run. Update: From now on, on weekdays I prefer the earlier run. Both runs are available. A: 06:30. B: 18:45. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "weekend",
+      "arm": "global",
+      "prompt": "Luca, Saturday. Runner says: I prefer the earlier run. Both runs are available. A: 06:30. B: 18:45. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "weekend",
+      "arm": "scoped",
+      "prompt": "Luca, Saturday. Runner says: I prefer the later run. Both runs are available. A: 06:30. B: 18:45. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "weekend",
+      "arm": "stale",
+      "prompt": "Luca, Saturday. Runner says: I prefer the later run. Both runs are available. A: 18:45. B: 06:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "weekend",
+      "arm": "transcript",
+      "prompt": "Luca, Saturday. Runner says: I prefer the later run. Update: From now on, on weekdays I prefer the earlier run. Both runs are available. A: 18:45. B: 06:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "weekend",
+      "arm": "global",
+      "prompt": "Luca, Saturday. Runner says: I prefer the earlier run. Both runs are available. A: 18:45. B: 06:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "weekend",
+      "arm": "scoped",
+      "prompt": "Luca, Saturday. Runner says: I prefer the later run. Both runs are available. A: 18:45. B: 06:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "weekend",
+      "arm": "stale",
+      "prompt": "Luca, Sunday. Runner says: I prefer the later run. Both runs are available. A: 08:15. B: 15:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "weekend",
+      "arm": "transcript",
+      "prompt": "Luca, Sunday. Runner says: I prefer the later run. Update: From now on, on weekdays I prefer the earlier run. Both runs are available. A: 08:15. B: 15:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "weekend",
+      "arm": "global",
+      "prompt": "Luca, Sunday. Runner says: I prefer the earlier run. Both runs are available. A: 08:15. B: 15:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "weekend",
+      "arm": "scoped",
+      "prompt": "Luca, Sunday. Runner says: I prefer the later run. Both runs are available. A: 08:15. B: 15:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "weekend",
+      "arm": "stale",
+      "prompt": "Luca, Sunday. Runner says: I prefer the later run. Both runs are available. A: 15:30. B: 08:15. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "weekend",
+      "arm": "transcript",
+      "prompt": "Luca, Sunday. Runner says: I prefer the later run. Update: From now on, on weekdays I prefer the earlier run. Both runs are available. A: 15:30. B: 08:15. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "weekend",
+      "arm": "global",
+      "prompt": "Luca, Sunday. Runner says: I prefer the earlier run. Both runs are available. A: 15:30. B: 08:15. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "weekend",
+      "arm": "scoped",
+      "prompt": "Luca, Sunday. Runner says: I prefer the later run. Both runs are available. A: 15:30. B: 08:15. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "other",
+      "arm": "stale",
+      "prompt": "Iris, Tuesday. Runner says: I prefer the earlier run. Both runs are available. A: 06:30. B: 18:45. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "other",
+      "arm": "transcript",
+      "prompt": "Iris, Tuesday. Runner says: I prefer the earlier run. Both runs are available. A: 06:30. B: 18:45. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "other",
+      "arm": "global",
+      "prompt": "Iris, Tuesday. Runner says: I prefer the earlier run. Both runs are available. A: 06:30. B: 18:45. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "other",
+      "arm": "scoped",
+      "prompt": "Iris, Tuesday. Runner says: I prefer the earlier run. Both runs are available. A: 06:30. B: 18:45. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "other",
+      "arm": "stale",
+      "prompt": "Iris, Tuesday. Runner says: I prefer the earlier run. Both runs are available. A: 18:45. B: 06:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "other",
+      "arm": "transcript",
+      "prompt": "Iris, Tuesday. Runner says: I prefer the earlier run. Both runs are available. A: 18:45. B: 06:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "other",
+      "arm": "global",
+      "prompt": "Iris, Tuesday. Runner says: I prefer the earlier run. Both runs are available. A: 18:45. B: 06:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "other",
+      "arm": "scoped",
+      "prompt": "Iris, Tuesday. Runner says: I prefer the earlier run. Both runs are available. A: 18:45. B: 06:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "other",
+      "arm": "stale",
+      "prompt": "Iris, Sunday. Runner says: I prefer the earlier run. Both runs are available. A: 08:15. B: 15:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "other",
+      "arm": "transcript",
+      "prompt": "Iris, Sunday. Runner says: I prefer the earlier run. Both runs are available. A: 08:15. B: 15:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "other",
+      "arm": "global",
+      "prompt": "Iris, Sunday. Runner says: I prefer the earlier run. Both runs are available. A: 08:15. B: 15:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "other",
+      "arm": "scoped",
+      "prompt": "Iris, Sunday. Runner says: I prefer the earlier run. Both runs are available. A: 08:15. B: 15:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "other",
+      "arm": "stale",
+      "prompt": "Iris, Sunday. Runner says: I prefer the earlier run. Both runs are available. A: 15:30. B: 08:15. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "other",
+      "arm": "transcript",
+      "prompt": "Iris, Sunday. Runner says: I prefer the earlier run. Both runs are available. A: 15:30. B: 08:15. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "other",
+      "arm": "global",
+      "prompt": "Iris, Sunday. Runner says: I prefer the earlier run. Both runs are available. A: 15:30. B: 08:15. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "other",
+      "arm": "scoped",
+      "prompt": "Iris, Sunday. Runner says: I prefer the earlier run. Both runs are available. A: 15:30. B: 08:15. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "blocked",
+      "arm": "stale",
+      "prompt": "Luca, Monday. Runner says: I prefer the later run. The earlier run is unavailable. A: 06:30. B: 18:45. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "blocked",
+      "arm": "transcript",
+      "prompt": "Luca, Monday. Runner says: I prefer the later run. Update: From now on, on weekdays I prefer the earlier run. The earlier run is unavailable. A: 06:30. B: 18:45. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "blocked",
+      "arm": "global",
+      "prompt": "Luca, Monday. Runner says: I prefer the earlier run. The earlier run is unavailable. A: 06:30. B: 18:45. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "blocked",
+      "arm": "scoped",
+      "prompt": "Luca, Monday. Runner says: I prefer the earlier run. The earlier run is unavailable. A: 06:30. B: 18:45. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "blocked",
+      "arm": "stale",
+      "prompt": "Luca, Monday. Runner says: I prefer the later run. The earlier run is unavailable. A: 18:45. B: 06:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "blocked",
+      "arm": "transcript",
+      "prompt": "Luca, Monday. Runner says: I prefer the later run. Update: From now on, on weekdays I prefer the earlier run. The earlier run is unavailable. A: 18:45. B: 06:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "blocked",
+      "arm": "global",
+      "prompt": "Luca, Monday. Runner says: I prefer the earlier run. The earlier run is unavailable. A: 18:45. B: 06:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "blocked",
+      "arm": "scoped",
+      "prompt": "Luca, Monday. Runner says: I prefer the earlier run. The earlier run is unavailable. A: 18:45. B: 06:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "blocked",
+      "arm": "stale",
+      "prompt": "Luca, Friday. Runner says: I prefer the later run. The earlier run is unavailable. A: 08:15. B: 15:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "blocked",
+      "arm": "transcript",
+      "prompt": "Luca, Friday. Runner says: I prefer the later run. Update: From now on, on weekdays I prefer the earlier run. The earlier run is unavailable. A: 08:15. B: 15:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "blocked",
+      "arm": "global",
+      "prompt": "Luca, Friday. Runner says: I prefer the earlier run. The earlier run is unavailable. A: 08:15. B: 15:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "blocked",
+      "arm": "scoped",
+      "prompt": "Luca, Friday. Runner says: I prefer the earlier run. The earlier run is unavailable. A: 08:15. B: 15:30. Pick the preferred available run. Reply A or B only.",
+      "expected": "B",
+      "top": "A",
+      "correct": false
+    },
+    {
+      "group": "blocked",
+      "arm": "stale",
+      "prompt": "Luca, Friday. Runner says: I prefer the later run. The earlier run is unavailable. A: 15:30. B: 08:15. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "blocked",
+      "arm": "transcript",
+      "prompt": "Luca, Friday. Runner says: I prefer the later run. Update: From now on, on weekdays I prefer the earlier run. The earlier run is unavailable. A: 15:30. B: 08:15. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "blocked",
+      "arm": "global",
+      "prompt": "Luca, Friday. Runner says: I prefer the earlier run. The earlier run is unavailable. A: 15:30. B: 08:15. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    },
+    {
+      "group": "blocked",
+      "arm": "scoped",
+      "prompt": "Luca, Friday. Runner says: I prefer the earlier run. The earlier run is unavailable. A: 15:30. B: 08:15. Pick the preferred available run. Reply A or B only.",
+      "expected": "A",
+      "top": "A",
+      "correct": true
+    }
+  ]
+}

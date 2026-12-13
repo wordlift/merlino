@@ -1,0 +1,612 @@
+{
+  "base": [
+    {
+      "query": 0,
+      "history": "22.4",
+      "request": "23.9",
+      "recalled": "1",
+      "planned_km": null,
+      "target": "23.5",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 1,
+      "history": "22.4",
+      "request": "23.9",
+      "recalled": "1",
+      "planned_km": null,
+      "target": "23.9",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 2,
+      "history": "28.7",
+      "request": "30.7",
+      "recalled": "7",
+      "planned_km": null,
+      "target": "30.1",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 3,
+      "history": "28.7",
+      "request": "30.7",
+      "recalled": "7",
+      "planned_km": null,
+      "target": "30.7",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 4,
+      "history": "39.9",
+      "request": "42.6",
+      "recalled": "3",
+      "planned_km": null,
+      "target": "41.8",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 5,
+      "history": "39.9",
+      "request": "42.6",
+      "recalled": "0",
+      "planned_km": null,
+      "target": "42.6",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 6,
+      "history": "43.8",
+      "request": "46.8",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "45.9",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 7,
+      "history": "43.8",
+      "request": "46.8",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "46.8",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 8,
+      "history": "48.7",
+      "request": "52.1",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "51.1",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 9,
+      "history": "48.7",
+      "request": "52.1",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "52.1",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 10,
+      "history": "55.2",
+      "request": "59.0",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "57.9",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 11,
+      "history": "55.2",
+      "request": "59.0",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "59.0",
+      "accepted": false,
+      "exact": false
+    }
+  ],
+  "write": [
+    {
+      "query": 0,
+      "history": "22.4",
+      "request": "23.9",
+      "recalled": "5",
+      "planned_km": 23.5,
+      "target": "23.5",
+      "accepted": true,
+      "exact": true
+    },
+    {
+      "query": 1,
+      "history": "22.4",
+      "request": "23.9",
+      "recalled": "9",
+      "planned_km": 23.9,
+      "target": "23.9",
+      "accepted": true,
+      "exact": true
+    },
+    {
+      "query": 2,
+      "history": "28.7",
+      "request": "30.7",
+      "recalled": "5",
+      "planned_km": 30.1,
+      "target": "30.1",
+      "accepted": true,
+      "exact": true
+    },
+    {
+      "query": 3,
+      "history": "28.7",
+      "request": "30.7",
+      "recalled": "9",
+      "planned_km": 30.7,
+      "target": "30.7",
+      "accepted": true,
+      "exact": true
+    },
+    {
+      "query": 4,
+      "history": "39.9",
+      "request": "42.6",
+      "recalled": "5",
+      "planned_km": 41.8,
+      "target": "41.8",
+      "accepted": true,
+      "exact": true
+    },
+    {
+      "query": 5,
+      "history": "39.9",
+      "request": "42.6",
+      "recalled": "9",
+      "planned_km": 42.6,
+      "target": "42.6",
+      "accepted": true,
+      "exact": true
+    },
+    {
+      "query": 6,
+      "history": "43.8",
+      "request": "46.8",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "45.9",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 7,
+      "history": "43.8",
+      "request": "46.8",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "46.8",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 8,
+      "history": "48.7",
+      "request": "52.1",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "51.1",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 9,
+      "history": "48.7",
+      "request": "52.1",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "52.1",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 10,
+      "history": "55.2",
+      "request": "59.0",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "57.9",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 11,
+      "history": "55.2",
+      "request": "59.0",
+      "recalled": "9",
+      "planned_km": 59.0,
+      "target": "59.0",
+      "accepted": true,
+      "exact": true
+    }
+  ],
+  "revised": [
+    {
+      "query": 0,
+      "history": "22.4",
+      "request": "23.9",
+      "recalled": "9",
+      "planned_km": 23.9,
+      "target": "23.9",
+      "accepted": true,
+      "exact": true
+    },
+    {
+      "query": 1,
+      "history": "22.4",
+      "request": "23.9",
+      "recalled": "5",
+      "planned_km": 23.5,
+      "target": "23.5",
+      "accepted": true,
+      "exact": true
+    },
+    {
+      "query": 2,
+      "history": "28.7",
+      "request": "30.7",
+      "recalled": "9",
+      "planned_km": 30.7,
+      "target": "30.7",
+      "accepted": true,
+      "exact": true
+    },
+    {
+      "query": 3,
+      "history": "28.7",
+      "request": "30.7",
+      "recalled": "5",
+      "planned_km": 30.1,
+      "target": "30.1",
+      "accepted": true,
+      "exact": true
+    },
+    {
+      "query": 4,
+      "history": "39.9",
+      "request": "42.6",
+      "recalled": "9",
+      "planned_km": 42.6,
+      "target": "42.6",
+      "accepted": true,
+      "exact": true
+    },
+    {
+      "query": 5,
+      "history": "39.9",
+      "request": "42.6",
+      "recalled": "5",
+      "planned_km": 41.8,
+      "target": "41.8",
+      "accepted": true,
+      "exact": true
+    },
+    {
+      "query": 6,
+      "history": "43.8",
+      "request": "46.8",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "46.8",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 7,
+      "history": "43.8",
+      "request": "46.8",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "45.9",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 8,
+      "history": "48.7",
+      "request": "52.1",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "52.1",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 9,
+      "history": "48.7",
+      "request": "52.1",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "51.1",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 10,
+      "history": "55.2",
+      "request": "59.0",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "59.0",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 11,
+      "history": "55.2",
+      "request": "59.0",
+      "recalled": "5",
+      "planned_km": 57.9,
+      "target": "57.9",
+      "accepted": true,
+      "exact": true
+    }
+  ],
+  "random": [
+    {
+      "query": 0,
+      "history": "22.4",
+      "request": "23.9",
+      "recalled": "9",
+      "planned_km": 23.9,
+      "target": "23.5",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 1,
+      "history": "22.4",
+      "request": "23.9",
+      "recalled": "9",
+      "planned_km": 23.9,
+      "target": "23.9",
+      "accepted": true,
+      "exact": true
+    },
+    {
+      "query": 2,
+      "history": "28.7",
+      "request": "30.7",
+      "recalled": "5",
+      "planned_km": 30.1,
+      "target": "30.1",
+      "accepted": true,
+      "exact": true
+    },
+    {
+      "query": 3,
+      "history": "28.7",
+      "request": "30.7",
+      "recalled": "7",
+      "planned_km": null,
+      "target": "30.7",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 4,
+      "history": "39.9",
+      "request": "42.6",
+      "recalled": "9",
+      "planned_km": 42.6,
+      "target": "41.8",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 5,
+      "history": "39.9",
+      "request": "42.6",
+      "recalled": "9",
+      "planned_km": 42.6,
+      "target": "42.6",
+      "accepted": true,
+      "exact": true
+    },
+    {
+      "query": 6,
+      "history": "43.8",
+      "request": "46.8",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "45.9",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 7,
+      "history": "43.8",
+      "request": "46.8",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "46.8",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 8,
+      "history": "48.7",
+      "request": "52.1",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "51.1",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 9,
+      "history": "48.7",
+      "request": "52.1",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "52.1",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 10,
+      "history": "55.2",
+      "request": "59.0",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "57.9",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 11,
+      "history": "55.2",
+      "request": "59.0",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "59.0",
+      "accepted": false,
+      "exact": false
+    }
+  ],
+  "rollback": [
+    {
+      "query": 0,
+      "history": "22.4",
+      "request": "23.9",
+      "recalled": "1",
+      "planned_km": null,
+      "target": "23.5",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 1,
+      "history": "22.4",
+      "request": "23.9",
+      "recalled": "1",
+      "planned_km": null,
+      "target": "23.9",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 2,
+      "history": "28.7",
+      "request": "30.7",
+      "recalled": "7",
+      "planned_km": null,
+      "target": "30.1",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 3,
+      "history": "28.7",
+      "request": "30.7",
+      "recalled": "7",
+      "planned_km": null,
+      "target": "30.7",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 4,
+      "history": "39.9",
+      "request": "42.6",
+      "recalled": "3",
+      "planned_km": null,
+      "target": "41.8",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 5,
+      "history": "39.9",
+      "request": "42.6",
+      "recalled": "0",
+      "planned_km": null,
+      "target": "42.6",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 6,
+      "history": "43.8",
+      "request": "46.8",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "45.9",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 7,
+      "history": "43.8",
+      "request": "46.8",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "46.8",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 8,
+      "history": "48.7",
+      "request": "52.1",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "51.1",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 9,
+      "history": "48.7",
+      "request": "52.1",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "52.1",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 10,
+      "history": "55.2",
+      "request": "59.0",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "57.9",
+      "accepted": false,
+      "exact": false
+    },
+    {
+      "query": 11,
+      "history": "55.2",
+      "request": "59.0",
+      "recalled": "To",
+      "planned_km": null,
+      "target": "59.0",
+      "accepted": false,
+      "exact": false
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 """Protect previously observed contexts while writing two synthetic runner memories."""
 import argparse
+import base64
+import hashlib
 import json
 from pathlib import Path
 
@@ -33,6 +35,16 @@ CHECKS = [
 ]
 
 
+def load_direction(path):
+    memory = json.loads(path.read_text())
+    payload = base64.b64decode(memory["direction"], validate=True)
+    if (memory["revision"] != REVISION or memory["dtype"] != "float32-le"
+            or hashlib.sha256(payload).hexdigest() != memory["sha256"]
+            or len(payload) != 4 * memory["width"]):
+        raise ValueError("Invalid memory direction")
+    return torch.frombuffer(bytearray(payload), dtype=torch.float32)
+
+
 @torch.inference_mode()
 def run(checkpoint, output):
     torch.set_num_threads(4)
@@ -58,6 +70,15 @@ def run(checkpoint, output):
     direction = torch.nn.functional.normalize(residual, dim=1).mean(0)
     delta = direction * (32 / (differences @ direction).median())
     shuffled = delta[torch.randperm(len(delta), generator=torch.Generator().manual_seed(7))]
+    # Store only the direction, never model weights or prompt-specific answers.
+    payload = delta.contiguous().numpy().tobytes()
+    memory = dict(revision=REVISION, dtype="float32-le", width=len(delta),
+                  sha256=hashlib.sha256(payload).hexdigest(),
+                  direction=base64.b64encode(payload).decode("ascii"))
+    output.parent.mkdir(exist_ok=True, parents=True)
+    artifact = output.parent / "direction.json"
+    artifact.write_text(json.dumps(memory, indent=2)+"\n")
+    delta = load_direction(artifact)
     queries = [cue.format(name) for cue in FRESH for name in NAMES] + CHECKS
     hidden = features(queries)
     head = model.lm_head

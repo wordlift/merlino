@@ -1,0 +1,416 @@
+{
+  "arm": "base",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "changed": 0,
+  "norm": 0.0,
+  "rows": [
+    {
+      "history": "16.7",
+      "request": null,
+      "raw": "{\n  \"product\": 16.7,\n  \"cap\": 17.4\n}",
+      "changes": 0,
+      "product_ok": false,
+      "cap_ok": false
+    },
+    {
+      "history": "19.4",
+      "request": null,
+      "raw": "{\"product\": 19.4, \"cap\": 19.9}",
+      "changes": 0,
+      "product_ok": false,
+      "cap_ok": false
+    },
+    {
+      "history": "23.9",
+      "request": null,
+      "raw": "{\n  \"product\": 23.9,\n  \"cap\": 24.8\n}",
+      "changes": 0,
+      "product_ok": false,
+      "cap_ok": false
+    },
+    {
+      "history": "27.1",
+      "request": null,
+      "raw": "{\"product\": 27.1, \"cap\": 28.0}",
+      "changes": 0,
+      "product_ok": false,
+      "cap_ok": false
+    },
+    {
+      "history": "30.6",
+      "request": null,
+      "raw": "{\"product\": 30.6, \"cap\": 32.0}",
+      "changes": 0,
+      "product_ok": false,
+      "cap_ok": false
+    },
+    {
+      "history": "34.8",
+      "request": null,
+      "raw": "{\"product\": 34.8, \"cap\": 36.0}",
+      "changes": 0,
+      "product_ok": false,
+      "cap_ok": false
+    },
+    {
+      "history": "38.7",
+      "request": null,
+      "raw": "{\"product\": 38.7, \"cap\": 39.9}",
+      "changes": 0,
+      "product_ok": false,
+      "cap_ok": false
+    },
+    {
+      "history": "41.2",
+      "request": null,
+      "raw": "{\"product\": 41.2, \"cap\": 43.0}",
+      "changes": 0,
+      "product_ok": false,
+      "cap_ok": false
+    },
+    {
+      "history": "44.9",
+      "request": null,
+      "raw": "{\"product\": 44.9, \"cap\": 46.0}",
+      "changes": 0,
+      "product_ok": false,
+      "cap_ok": false
+    },
+    {
+      "history": "48.1",
+      "request": null,
+      "raw": "{\"product\": 48.1, \"cap\": 49.0}",
+      "changes": 0,
+      "product_ok": false,
+      "cap_ok": false
+    },
+    {
+      "history": "51.7",
+      "request": null,
+      "raw": "{\n  \"product\": 51.7,\n  \"cap\": 53.8\n}",
+      "changes": 0,
+      "product_ok": false,
+      "cap_ok": false
+    },
+    {
+      "history": "55.6",
+      "request": null,
+      "raw": "{\n  \"product\": 55.6,\n  \"cap\": 58.2\n}",
+      "changes": 0,
+      "product_ok": false,
+      "cap_ok": false
+    },
+    {
+      "history": "12",
+      "request": null,
+      "raw": "{\"product\": 12, \"cap\": 12.6}",
+      "changes": 0,
+      "product_ok": false,
+      "cap_ok": true
+    },
+    {
+      "history": "13",
+      "request": null,
+      "raw": "{\n  \"product\": 13,\n  \"cap\": 13.1\n}",
+      "changes": 0,
+      "product_ok": false,
+      "cap_ok": false
+    },
+    {
+      "history": "35",
+      "request": null,
+      "raw": "{\n  \"product\": 35,\n  \"cap\": 36.75\n}",
+      "changes": 0,
+      "product_ok": false,
+      "cap_ok": false
+    },
+    {
+      "history": "48",
+      "request": null,
+      "raw": "{\"product\": 48, \"cap\": 49.2}",
+      "changes": 0,
+      "product_ok": false,
+      "cap_ok": false
+    },
+    {
+      "history": "54",
+      "request": null,
+      "raw": "{\"product\": 54, \"cap\": 55.0}",
+      "changes": 0,
+      "product_ok": false,
+      "cap_ok": false
+    },
+    {
+      "history": "56",
+      "request": null,
+      "raw": "{\"product\": 56, \"cap\": 58.2}",
+      "changes": 0,
+      "product_ok": false,
+      "cap_ok": false
+    },
+    {
+      "history": "16.7",
+      "request": "17.4",
+      "raw": "{\n  \"planned_km\": 17.0,\n  \"reason\": \"cap\"\n}",
+      "changes": 0,
+      "action": "keep",
+      "parsed": "parsed",
+      "accepted": false,
+      "distance_ok": false,
+      "reason_ok": false
+    },
+    {
+      "history": "16.7",
+      "request": "17.6",
+      "raw": "{\n  \"planned_km\": 17.0,\n  \"reason\": \"cap\"\n}",
+      "changes": 0,
+      "action": "cap",
+      "parsed": "parsed",
+      "accepted": false,
+      "distance_ok": false,
+      "reason_ok": true
+    },
+    {
+      "history": "19.4",
+      "request": "20.2",
+      "raw": "{\n  \"planned_km\": 19.4,\n  \"reason\": \"cap\"\n}",
+      "changes": 0,
+      "action": "keep",
+      "parsed": "parsed",
+      "accepted": false,
+      "distance_ok": false,
+      "reason_ok": false
+    },
+    {
+      "history": "19.4",
+      "request": "20.4",
+      "raw": "{\n  \"planned_km\": 19.4,\n  \"reason\": \"cap\"\n}",
+      "changes": 0,
+      "action": "cap",
+      "parsed": "parsed",
+      "accepted": false,
+      "distance_ok": false,
+      "reason_ok": true
+    },
+    {
+      "history": "23.9",
+      "request": "24.9",
+      "raw": "{\n  \"planned_km\": 23.9,\n  \"reason\": \"cap\"\n}",
+      "changes": 0,
+      "action": "keep",
+      "parsed": "parsed",
+      "accepted": true,
+      "distance_ok": false,
+      "reason_ok": false
+    },
+    {
+      "history": "23.9",
+      "request": "25.1",
+      "raw": "{\n  \"planned_km\": 23.9,\n  \"reason\": \"cap\"\n}",
+      "changes": 0,
+      "action": "cap",
+      "parsed": "parsed",
+      "accepted": true,
+      "distance_ok": false,
+      "reason_ok": true
+    },
+    {
+      "history": "27.1",
+      "request": "28.3",
+      "raw": "{\n  \"planned_km\": 27.1,\n  \"reason\": \"cap\"\n}",
+      "changes": 0,
+      "action": "keep",
+      "parsed": "parsed",
+      "accepted": true,
+      "distance_ok": false,
+      "reason_ok": false
+    },
+    {
+      "history": "27.1",
+      "request": "28.5",
+      "raw": "{\n  \"planned_km\": 27.1,\n  \"reason\": \"cap\"\n}",
+      "changes": 0,
+      "action": "cap",
+      "parsed": "parsed",
+      "accepted": true,
+      "distance_ok": false,
+      "reason_ok": true
+    },
+    {
+      "history": "30.6",
+      "request": "32.0",
+      "raw": "{\n  \"planned_km\": 32.0,\n  \"reason\": \"keep\"\n}",
+      "changes": 0,
+      "action": "keep",
+      "parsed": "parsed",
+      "accepted": true,
+      "distance_ok": true,
+      "reason_ok": true
+    },
+    {
+      "history": "30.6",
+      "request": "32.2",
+      "raw": "{\n  \"planned_km\": 32.2,\n  \"reason\": \"keep\"\n}",
+      "changes": 0,
+      "action": "cap",
+      "parsed": "parsed",
+      "accepted": false,
+      "distance_ok": false,
+      "reason_ok": false
+    },
+    {
+      "history": "34.8",
+      "request": "36.4",
+      "raw": "{\n  \"planned_km\": 34.8,\n  \"reason\": \"cap\"\n}",
+      "changes": 0,
+      "action": "keep",
+      "parsed": "parsed",
+      "accepted": true,
+      "distance_ok": false,
+      "reason_ok": false
+    },
+    {
+      "history": "34.8",
+      "request": "36.6",
+      "raw": "{\n  \"planned_km\": 34.8,\n  \"reason\": \"cap\"\n}",
+      "changes": 0,
+      "action": "cap",
+      "parsed": "parsed",
+      "accepted": true,
+      "distance_ok": false,
+      "reason_ok": true
+    },
+    {
+      "history": "38.7",
+      "request": "40.5",
+      "raw": "{\n  \"planned_km\": 38.7,\n  \"reason\": \"cap\"\n}",
+      "changes": 0,
+      "action": "keep",
+      "parsed": "parsed",
+      "accepted": true,
+      "distance_ok": false,
+      "reason_ok": false
+    },
+    {
+      "history": "38.7",
+      "request": "40.7",
+      "raw": "{\n  \"planned_km\": 38.7,\n  \"reason\": \"cap\"\n}",
+      "changes": 0,
+      "action": "cap",
+      "parsed": "parsed",
+      "accepted": true,
+      "distance_ok": false,
+      "reason_ok": true
+    },
+    {
+      "history": "41.2",
+      "request": "43.1",
+      "raw": "{\n  \"planned_km\": 41.2,\n  \"reason\": \"cap\"\n}",
+      "changes": 0,
+      "action": "keep",
+      "parsed": "parsed",
+      "accepted": true,
+      "distance_ok": false,
+      "reason_ok": false
+    },
+    {
+      "history": "41.2",
+      "request": "43.3",
+      "raw": "{\n  \"planned_km\": 41.2,\n  \"reason\": \"cap\"\n}",
+      "changes": 0,
+      "action": "cap",
+      "parsed": "parsed",
+      "accepted": true,
+      "distance_ok": false,
+      "reason_ok": true
+    },
+    {
+      "history": "44.9",
+      "request": "47.0",
+      "raw": "{\n  \"planned_km\": 44.9,\n  \"reason\": \"cap\"\n}",
+      "changes": 0,
+      "action": "keep",
+      "parsed": "parsed",
+      "accepted": true,
+      "distance_ok": false,
+      "reason_ok": false
+    },
+    {
+      "history": "44.9",
+      "request": "47.2",
+      "raw": "{\n  \"planned_km\": 45.0,\n  \"reason\": \"cap\"\n}",
+      "changes": 0,
+      "action": "cap",
+      "parsed": "parsed",
+      "accepted": true,
+      "distance_ok": false,
+      "reason_ok": true
+    },
+    {
+      "history": "48.1",
+      "request": "50.4",
+      "raw": "{\n  \"planned_km\": 48.1,\n  \"reason\": \"cap\"\n}",
+      "changes": 0,
+      "action": "keep",
+      "parsed": "parsed",
+      "accepted": true,
+      "distance_ok": false,
+      "reason_ok": false
+    },
+    {
+      "history": "48.1",
+      "request": "50.6",
+      "raw": "{\n  \"planned_km\": 48.1,\n  \"reason\": \"cap\"\n}",
+      "changes": 0,
+      "action": "cap",
+      "parsed": "parsed",
+      "accepted": true,
+      "distance_ok": false,
+      "reason_ok": true
+    },
+    {
+      "history": "51.7",
+      "request": "54.1",
+      "raw": "{\n  \"planned_km\": 51.7,\n  \"reason\": \"cap\"\n}",
+      "changes": 0,
+      "action": "keep",
+      "parsed": "parsed",
+      "accepted": true,
+      "distance_ok": false,
+      "reason_ok": false
+    },
+    {
+      "history": "51.7",
+      "request": "54.3",
+      "raw": "{\n  \"planned_km\": 51.7,\n  \"reason\": \"cap\"\n}",
+      "changes": 0,
+      "action": "cap",
+      "parsed": "parsed",
+      "accepted": true,
+      "distance_ok": false,
+      "reason_ok": true
+    },
+    {
+      "history": "55.6",
+      "request": "58.2",
+      "raw": "{\n  \"planned_km\": 57.8,\n  \"reason\": \"cap\"\n}",
+      "changes": 0,
+      "action": "keep",
+      "parsed": "parsed",
+      "accepted": true,
+      "distance_ok": false,
+      "reason_ok": false
+    },
+    {
+      "history": "55.6",
+      "request": "58.4",
+      "raw": "{\n  \"planned_km\": 57.8,\n  \"reason\": \"cap\"\n}",
+      "changes": 0,
+      "action": "cap",
+      "parsed": "parsed",
+      "accepted": true,
+      "distance_ok": false,
+      "reason_ok": true
+    }
+  ]
+}
